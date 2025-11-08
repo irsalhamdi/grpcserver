@@ -1,0 +1,77 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status is OK": {
+                    "name": "status is OK",
+                    "path": "::status is OK",
+                    "id": "d83a99fb6db0de09e9f0d32dd8d2e9d5",
+                    "passes": 1429732,
+                    "fails": 0
+                },
+                "got message": {
+                    "name": "got message",
+                    "path": "::got message",
+                    "id": "4e8ec2ece9c6bf307ef8820d1c21aa10",
+                    "passes": 1429732,
+                    "fails": 0
+                }
+            }
+    },
+    "metrics": {
+        "iterations": {
+            "count": 1429732,
+            "rate": 47657.185275702665
+        },
+        "vus_max": {
+            "min": 50,
+            "max": 50,
+            "value": 50
+        },
+        "data_sent": {
+            "count": 149245629,
+            "rate": 4974797.089833467
+        },
+        "errors": {
+            "passes": 0,
+            "fails": 0,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "checks": {
+            "passes": 2859464,
+            "fails": 0,
+            "value": 1
+        },
+        "data_received": {
+            "count": 149311292,
+            "rate": 4976985.8313296065
+        },
+        "iteration_duration": {
+            "avg": 1.0394971708474066,
+            "min": 0.063875,
+            "med": 0.84875,
+            "max": 28.284833,
+            "p(90)": 1.9095,
+            "p(95)": 2.449791
+        },
+        "vus": {
+            "value": 50,
+            "min": 50,
+            "max": 50
+        },
+        "grpc_req_duration": {
+            "avg": 0.9731519437545001,
+            "min": 0.039625,
+            "med": 0.7925205,
+            "max": 28.234375,
+            "p(90)": 1.8183289000000014,
+            "p(95)": 2.336167
+        }
+    }
+}
